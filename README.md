@@ -15,3 +15,15 @@
 ```bash
 python3 -m unittest discover -s tests -v
 ```
+
+### 长期运行的后端
+
+`training_center/` 是长期使用的后端：以 SQLite 保存申报、场次、席位、到课与完成凭证，
+对外提供学校、教师、中心三类视角。启动方式：
+
+```bash
+python3 -m training_center.server --db training.db --data data --port 8080
+```
+
+首次启动会把 `data/` 的合成资料导入数据库，之后按业务规则增量处理。
+接口与错误码见 [`docs/backend-contract.md`](docs/backend-contract.md)。
