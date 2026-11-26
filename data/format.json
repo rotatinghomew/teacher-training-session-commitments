@@ -1,0 +1,76 @@
+{
+  "documents": {
+    "teachers": [
+      "id",
+      "schools"
+    ],
+    "curriculum": [
+      "id",
+      "edition",
+      "unit",
+      "modality",
+      "prior_accepted"
+    ],
+    "tutors": [
+      "id",
+      "edition",
+      "units",
+      "available"
+    ],
+    "venues": [
+      "id",
+      "capacity",
+      "modality",
+      "windows"
+    ],
+    "windows": [
+      "id",
+      "start",
+      "end"
+    ],
+    "needs": [
+      "id",
+      "school",
+      "teacher",
+      "edition",
+      "units",
+      "possible_windows"
+    ],
+    "records": [
+      "id",
+      "teacher",
+      "unit",
+      "edition",
+      "completed",
+      "origin"
+    ]
+  },
+  "references": [
+    [
+      "needs",
+      "teacher",
+      "teachers"
+    ],
+    [
+      "needs",
+      "possible_windows",
+      "windows"
+    ],
+    [
+      "tutors",
+      "available",
+      "windows"
+    ],
+    [
+      "venues",
+      "windows",
+      "windows"
+    ],
+    [
+      "records",
+      "teacher",
+      "teachers"
+    ]
+  ],
+  "scoped_ids": {}
+}

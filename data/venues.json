@@ -1,0 +1,28 @@
+[
+  {
+    "id": "lab-east",
+    "capacity": 3,
+    "modality": "room",
+    "windows": [
+      "morning",
+      "afternoon"
+    ]
+  },
+  {
+    "id": "lab-west",
+    "capacity": 2,
+    "modality": "room",
+    "windows": [
+      "morning"
+    ]
+  },
+  {
+    "id": "online-01",
+    "capacity": 5,
+    "modality": "remote",
+    "windows": [
+      "morning",
+      "afternoon"
+    ]
+  }
+]

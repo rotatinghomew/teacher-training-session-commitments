@@ -1,0 +1,47 @@
+[
+  {
+    "id": "inst-a",
+    "edition": "physics-b",
+    "units": [
+      "安全导览",
+      "数据记录"
+    ],
+    "available": [
+      "morning",
+      "afternoon"
+    ]
+  },
+  {
+    "id": "inst-b",
+    "edition": "physics-b",
+    "units": [
+      "数据记录",
+      "测量演示"
+    ],
+    "available": [
+      "morning"
+    ]
+  },
+  {
+    "id": "inst-c",
+    "edition": "physics-b",
+    "units": [
+      "数据记录"
+    ],
+    "available": [
+      "morning",
+      "afternoon"
+    ]
+  },
+  {
+    "id": "inst-d",
+    "edition": "physics-c",
+    "units": [
+      "测量演示",
+      "数据记录"
+    ],
+    "available": [
+      "afternoon"
+    ]
+  }
+]

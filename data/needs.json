@@ -1,0 +1,54 @@
+[
+  {
+    "id": "nom-01",
+    "school": "s01",
+    "teacher": "t01",
+    "edition": "physics-b",
+    "units": [
+      "安全导览",
+      "测量演示"
+    ],
+    "possible_windows": [
+      "morning"
+    ]
+  },
+  {
+    "id": "nom-02",
+    "school": "s02",
+    "teacher": "t01",
+    "edition": "physics-b",
+    "units": [
+      "数据记录",
+      "测量演示"
+    ],
+    "possible_windows": [
+      "morning",
+      "afternoon"
+    ]
+  },
+  {
+    "id": "nom-03",
+    "school": "s02",
+    "teacher": "t02",
+    "edition": "physics-b",
+    "units": [
+      "数据记录"
+    ],
+    "possible_windows": [
+      "morning",
+      "afternoon"
+    ]
+  },
+  {
+    "id": "nom-04",
+    "school": "s03",
+    "teacher": "t04",
+    "edition": "physics-c",
+    "units": [
+      "测量演示"
+    ],
+    "possible_windows": [
+      "afternoon"
+    ]
+  }
+]

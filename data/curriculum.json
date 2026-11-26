@@ -1,0 +1,54 @@
+[
+  {
+    "id": "cur-1",
+    "edition": "physics-b",
+    "unit": "安全导览",
+    "modality": [
+      "remote",
+      "room"
+    ],
+    "prior_accepted": [
+      "physics-a"
+    ]
+  },
+  {
+    "id": "cur-2",
+    "edition": "physics-b",
+    "unit": "数据记录",
+    "modality": [
+      "room"
+    ],
+    "prior_accepted": [
+      "physics-a"
+    ]
+  },
+  {
+    "id": "cur-3",
+    "edition": "physics-b",
+    "unit": "测量演示",
+    "modality": [
+      "room"
+    ],
+    "prior_accepted": []
+  },
+  {
+    "id": "cur-4",
+    "edition": "physics-c",
+    "unit": "测量演示",
+    "modality": [
+      "room"
+    ],
+    "prior_accepted": [
+      "physics-b"
+    ]
+  },
+  {
+    "id": "cur-5",
+    "edition": "physics-c",
+    "unit": "数据记录",
+    "modality": [
+      "room"
+    ],
+    "prior_accepted": []
+  }
+]
